@@ -1,4 +1,4 @@
-name=input("Enter the Employee Name: ")
+name=input("Enter the employee name: ")
 wage=float(input("Enter the hourly wage: "))
 ot_hour=float(input("Enter the overtime hours: "))
 ot_payment=wage*ot_hour*1.5
@@ -8,3 +8,4 @@ print("Employee Name: ",name)
 print("Hourly Wage: ",wage)
 print("No. of Overtime Hours: ",ot_hour)
 print("Overtime Wage: ",ot_payment)
+print("Thank you")
